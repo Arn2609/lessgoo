@@ -1,4 +1,4 @@
 # lessgoo
 first git repoossss
 
-me Aryannnnn
+me Aryannnnn (Jaduu)
